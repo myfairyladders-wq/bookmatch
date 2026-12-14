@@ -1,0 +1,6 @@
+{
+  "name": "서재노트 — 자기 선택적 독서 활동지",
+  "description": "고등학생의 자기 선택적 독서를 위한 BOOKMATCH 9요소 탐색, 도서 추천, 퀴즈·토론 및 책갈피 제작 활동지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
